@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: inspect-swe
-  version: "0.3.4"
+  version: "0.3.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/inspect_swe-${{ version }}.tar.gz
-  sha256: edb416a9d49dd48bcd31498a103cb0623a1357c846943f5dc5a0e34bd3816aaf
+  sha256: 72f2ed4125be716bd1be056cc15592f7d285e1c783c94e7052b2a5ca0e4d00e4
 
 build:
   number: 0
